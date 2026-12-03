@@ -1,0 +1,16 @@
+Блок 1: Файлы (File)
+• Задача 1: Открыть и сохранить файл в другом формате. Команды: Image.open, Image.save.
+• Задача 2: Вывести размеры и цветовой режим. Команды: Image.size, Image.mode.
+Блок 2: Повороты (Rotate)
+• Задача 3: Повернуть по часовой стрелке без обрезки краев. Команда: Image.rotate.
+• Задача 4: Перевернуть на 180 градусов другим способом. Команды: Image.transpose, Image.Transpose.ROTATE_180.
+Блок 3: Изменение размера (Resize / Scale)
+• Задача 5: Уменьшить картинку ровно в 2 раза от текущего размера. Команды: Image.width, Image.height, Image.resize.
+• Задача 6: Сжать до 300x300 пикселей со сглаживанием. Команды: Image.resize, Image.Resampling.LANCZOS.
+Блок 4: Эффекты (Effects)
+• Задача 7 (Black White): Сделать картинку чёрно-белой. Команда: Image.convert.
+• Задача 8 (Blur): Размыть картинку по Гауссу. Команды: Image.filter, ImageFilter.GaussianBlur.
+• Задача 9 (Sharpen): Повысить резкость. Команды: Image.filter, ImageFilter.SHARPEN.
+Блок 5: Коррекция (Adjustments)
+• Задача 10 (Brightness): Изменить яркость. Команды: ImageEnhance.Brightness, ImageEnhance.Brightness.enhance.
+• Задача 11 (Contrast): Изменить контрастность. Команды: ImageEnhance.Contrast, ImageEnhance.Contrast.enhance.
